@@ -1,0 +1,42 @@
+{
+  "name": "wc2026-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated FIFA World Cup 2026 YouTube Shorts factory (Claude + Remotion + msedge-tts)",
+  "scripts": {
+    "make": "node src/orchestrate.mjs",
+    "script": "node src/steps/01-script.mjs",
+    "tts": "node src/steps/03-tts.mjs",
+    "image": "node src/steps/03b-image.mjs",
+    "render": "node src/steps/04-render.mjs",
+    "qa": "node src/steps/05-qa.mjs",
+    "meta": "node src/steps/06-metadata.mjs",
+    "upload": "node src/steps/07-upload.mjs",
+    "studio": "remotion studio remotion/src/index.ts"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.10.1",
+    "@remotion/bundler": "^4.0.473",
+    "@remotion/captions": "^4.0.473",
+    "@remotion/cli": "^4.0.473",
+    "@remotion/google-fonts": "^4.0.473",
+    "@remotion/renderer": "^4.0.473",
+    "dotenv": "^17.4.2",
+    "execa": "^9.6.1",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "googleapis": "^173.0.0",
+    "msedge-tts": "^2.0.5",
+    "nodemailer": "^8.0.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.473",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "winner_prediction",
+    "label": "Who will win the 2026 World Cup? (winner pick)",
+    "template": "TierList",
+    "weight": 4,
+    "timing": "pre",
+    "hint": "The single highest-view faceless WC2026 format (proven). Rank the REAL title contenders toward one bold winner pick, withholding your #1 to the final 4s. Title MUST be a bold open question or stakes claim in the high-CTR style: ALL-CAPS allowed, one conflict/stakes word (CHAOS, SHOCK, TRAP, WARZONE, NIGHTMARE, DESTROYED), an open question ('Who will REALLY win?'), one emoji 🏆🔥. End on 'Your winner below 👇' to bait comments. Stylized non-likeness, generic kit colors, no real-player faces.",
+    "examples": [
+      "Who will REALLY win the 2026 World Cup? 🏆🔥",
+      "The 2026 World Cup winner nobody is predicting 👀",
+      "5 teams who can win it all — ranked"
+    ]
+  },
+  {
+    "id": "format_48_explained",
+    "label": "48-team format, explained for Americans",
+    "template": "Explainer",
+    "weight": 3,
+    "timing": "pre",
+    "hint": "The defining 2026 story and peak pre-kickoff search. Walk a newcomer through 48 teams -> 12 groups -> top 2 + 8 best thirds -> the new Round of 32, in under 40s. Hook on the scale, reveal the 'catch' (best-thirds) last.",
+    "examples": [
+      "The 48-team World Cup, explained in 40 seconds",
+      "How do 8 'best third-place' teams advance?",
+      "The new Round of 32 nobody told you about"
+    ]
+  },
+  {
+    "id": "new_rules_2026",
+    "label": "New 2026 rules you'll see first",
+    "template": "Explainer",
+    "weight": 3,
+    "timing": "pre",
+    "hint": "Footage-free goldmine nobody has b-roll for: explain ONE brand-new 2026 rule clean and simple, withhold the consequence to the end.",
+    "examples": [
+      "The 8-second keeper rule that gives away a corner",
+      "5-second throw-in countdown + the ref's hand signal",
+      "Ref body-cams on the big screen, explained"
+    ]
+  },
+  {
+    "id": "newcomer_rule",
+    "label": "Soccer basics for new US fans",
+    "template": "Explainer",
+    "weight": 3,
+    "timing": "pre",
+    "hint": "Teach ONE concept a first-time American viewer needs, plain words, animated diagram. Hook with a relatable stakes line ('Everyone at your watch party gets this wrong').",
+    "examples": [
+      "Offside in 30 seconds",
+      "Why a 0-0 is NOT boring",
+      "Group-stage points math: who actually goes through"
+    ]
+  },
+  {
+    "id": "dark_horse_countdown",
+    "label": "Top 5 dark horses (countdown)",
+    "template": "StatCard",
+    "weight": 3,
+    "timing": "pre",
+    "hint": "Countdown with #1 withheld to the final 4s: reveal 5->2 fast with one stat each, tease '#1 nobody is talking about', end on 'Your #1 below 👇'.",
+    "examples": [
+      "Top 5 dark horses who could shock 2026",
+      "Top 5 breakout young stars to watch",
+      "5 debutant nations casual fans are sleeping on"
+    ]
+  },
+  {
+    "id": "guess_quiz",
+    "label": "Guess the player / team in 3 clues",
+    "template": "StatCard",
+    "weight": 3,
+    "timing": "evergreen",
+    "hint": "Highest watch-time faceless format: pose a guess, drip 3 clues (stats/silhouette/era), force the viewer to stay for the reveal at the very end. CTA 'Comment your guess BEFORE the reveal'. Loops back to clue 1.",
+    "examples": [
+      "Guess the World Cup legend in 3 clues",
+      "Which nation does this insane stat belong to?",
+      "Name the team from these 3 hints"
+    ]
+  },
+  {
+    "id": "comparison_duel",
+    "label": "Head-to-head stat duel",
+    "template": "StatCard",
+    "weight": 3,
+    "timing": "evergreen",
+    "hint": "Manufacture debate: A vs B side-by-side stat duel, each number a micro-cliffhanger, withhold the 'winner' to the end -> end on 'You decide 👇'. Stylized non-likeness, generic kit colors.",
+    "examples": [
+      "USA vs Mexico: who's actually better at 2026?",
+      "Messi vs Mbappe by the numbers",
+      "Group favorites, head to head"
+    ]
+  },
+  {
+    "id": "group_tier_rank",
+    "label": "Group power ranking (S to F)",
+    "template": "TierList",
+    "weight": 2,
+    "timing": "pre",
+    "hint": "Comment-bait tier list: rank each team's REAL chance to advance with a one-line reason, end on 'Who did I rank too low? 👇'. One per group = 12 episodes.",
+    "examples": [
+      "Ranking every Group D team's real chance (S-F)",
+      "Group of Death, ranked",
+      "Host nations tiered: USA vs Mexico vs Canada"
+    ]
+  },
+  {
+    "id": "hot_take_claim",
+    "label": "Contrarian hot-take prediction",
+    "template": "Prediction",
+    "weight": 3,
+    "timing": "pre",
+    "hint": "Open with a bold counterintuitive claim, defend it with ONE animated stat so it reads as analysis not noise, end on 'Tell me I'm wrong 👇'. Loop: final trophy frame matches frame 0.",
+    "examples": [
+      "Brazil is NOT winning 2026 — the bracket proves it",
+      "The host nation that will embarrass everyone",
+      "Messi won't be the best player at this World Cup"
+    ]
+  },
+  {
+    "id": "usmnt_primer",
+    "label": "USMNT / host-nation hook",
+    "template": "Prediction",
+    "weight": 3,
+    "timing": "pre",
+    "hint": "Lead with the American entry-point to widen the funnel, then pivot to a wider storyline for retention. Anchor on the June 12 USA vs Paraguay opener as a follow CTA. Red-white-blue silhouettes, no real faces.",
+    "examples": [
+      "Can the USA actually win on home soil? What history says",
+      "USA vs Paraguay, June 12: a first-timer's primer",
+      "If these 3 things happen, USA reaches the semis"
+    ]
+  },
+  {
+    "id": "stat_shocker",
+    "label": "Shocking stat reveal",
+    "template": "StatCard",
+    "weight": 3,
+    "timing": "evergreen",
+    "hint": "One jaw-dropping number IS the hook (frame 0). Animate it, one punchy TTS line, end on 'Save this'. Cheapest to mass-produce; spin 30+ from the 48-team field.",
+    "examples": [
+      "The smallest nation to ever reach a World Cup",
+      "Most goals in a single World Cup",
+      "Youngest scorer ever"
+    ]
+  },
+  {
+    "id": "debutant_arc",
+    "label": "Debutant-nation underdog arc",
+    "template": "PlayerStory",
+    "weight": 2,
+    "timing": "evergreen",
+    "hint": "Setup-conflict-payoff arc over stylized illustrated scenes (no likeness), end on a StatCard payoff. Lean on fresh, low-competition debutant storylines.",
+    "examples": [
+      "Curaçao: the smallest nation ever to qualify",
+      "Cape Verde's improbable road to 2026",
+      "From refugee camp to the World Cup"
+    ]
+  },
+  {
+    "id": "player_legend",
+    "label": "Player legend / journey",
+    "template": "PlayerStory",
+    "weight": 1,
+    "timing": "evergreen",
+    "hint": "The arc of one player remembered from or heading into the World Cup. Make us care fast; emotional question pulls viewers through. Stylized non-likeness.",
+    "examples": [
+      "Messi's last dance",
+      "A forgotten cult hero",
+      "The striker who scored 13 in one World Cup"
+    ]
+  },
+  {
+    "id": "loop_bait",
+    "label": "6-second loop-bait infographic (Night Owl format)",
+    "template": "LoopBait",
+    "weight": 3,
+    "timing": "evergreen",
+    "hint": "A 6-SECOND looping infographic with NO narration: one bold graphic (VS stat duel, 3-clue guess quiz, shocking stat list, or knockout-path steps) that reads fully in one loop and restarts. The loop inflates watch-time; the TITLE carries the hook (curiosity/debate + emoji) and the DESCRIPTION baits comments. Debate topics (Messi vs Ronaldo, WC vs Super Bowl, who wins the group) outperform neutral facts. Produced by src/lib/loopbait.mjs, not the narrated pipeline.",
+    "examples": [
+      "Portugal's NIGHTMARE World Cup bracket! 🥶🔥",
+      "Most WC finals played by country 😳🔥",
+      "The dumbest football argument ever? 💀🔥",
+      "Guess the 2010 World Cup MVP! 😳"
+    ]
+  },
+  {
+    "id": "transfer_leak",
+    "label": "Transfer-window leaked document (6s loop-bait)",
+    "template": "LeakedDoc",
+    "weight": 5,
+    "timing": "evergreen",
+    "hint": "The leaked-document meme applied to the transfer window — the hottest football topic while the market is open (rumors now, done deals once the WC ends). A fake CONFIDENTIAL agent paper lists TODAY'S real transfer sagas (found via WebSearch) presented as 'done deals', with the most controversial saga marked '←' and one absurd punchline row '(?!)'. Produced by src/lib/loopbait.mjs variant 'transfer' (3x weighted in its rotation), not the narrated pipeline.",
+    "examples": [
+      "My Uncle Is A Football Agent And Sent Me This 🥶🔥",
+      "Leaked From The Agents' Group Chat 💀",
+      "Every Done Deal This Summer… Leaked 😳🔥"
+    ]
+  },
+  {
+    "id": "var_verdict",
+    "label": "VAR / offside verdict",
+    "template": "VarVerdict",
+    "weight": 3,
+    "timing": "post",
+    "hint": "Open on the disputed call as a QUESTION, recreate the contact/offside line top-down with stylized silhouettes, quote the exact law, slam a CORRECT or WRONG stamp in the final 3s. (Better with a future VarVerdict template.)",
+    "examples": [
+      "Was that last-second penalty actually correct?",
+      "Offside or onside? The call that decided the group",
+      "2026's VAR-for-corners rule overturns a goal"
+    ]
+  },
+  {
+    "id": "stoppage_swing",
+    "label": "Stoppage-time 'everything changed'",
+    "template": "Scoreboard",
+    "weight": 3,
+    "timing": "post",
+    "hint": "Pure stakes, zero footage: scoreboard ticking into 90+X, the score flips, then the group table re-sorts showing who leaps up or drops out. (Better with a future Scoreboard template.)",
+    "examples": [
+      "90+5 and they just knocked out a giant",
+      "One goal flipped the entire group in stoppage time",
+      "From eliminated to top of the group in 30 seconds"
+    ]
+  },
+  {
+    "id": "three_numbers",
+    "label": "3 numbers that decided it",
+    "template": "StatCard",
+    "weight": 3,
+    "timing": "post",
+    "hint": "Auto-trigger at full-time: the 3 stats (xG, shots, possession) that explain the result, end on a mini group-table jump. Templated so only the data swaps -> ship within ~60 min.",
+    "examples": [
+      "USA 2-1: the 3 numbers that decided it",
+      "They had 71% possession and still lost — here's how",
+      "One stat exposes why the favorite nearly went out"
+    ]
+  },
+  {
+    "id": "red_card_tracker",
+    "label": "Red card + suspension knock-on",
+    "template": "Explainer",
+    "weight": 3,
+    "timing": "post",
+    "hint": "Card-flip, one-line offence with the law (DOGSO / violent conduct / 2026's covering-the-mouth red), then a suspension tracker: who he misses next. Ship within minutes of a sending-off.",
+    "examples": [
+      "Red in the 88th — and it wrecks their next match",
+      "Why that second yellow was actually correct",
+      "New in 2026: sent off for covering your mouth"
+    ]
+  },
+  {
+    "id": "penalty_board",
+    "label": "Penalty / shootout board",
+    "template": "ShootoutBoard",
+    "weight": 2,
+    "timing": "post",
+    "hint": "Kick-by-kick shootout board (goal/miss dots on a stylized net), pace TTS for tension, freeze on the decisive miss/save, stamp 'ELIMINATED'. (Better with a future ShootoutBoard template.)",
+    "examples": [
+      "5 takers, one blink decides who goes home",
+      "The penalty miss that ended their World Cup",
+      "Saved! The shootout that sent the hosts through"
+    ]
+  },
+  {
+    "id": "manager_quote",
+    "label": "Post-match quote card",
+    "template": "Explainer",
+    "weight": 2,
+    "timing": "post",
+    "hint": "Turn a presser/touchline outburst into a typographic quote card read aloud, stylized non-likeness avatar, end on 'Was he right? 👇'. One controversy spawns an extra Short.",
+    "examples": [
+      "'That decision cost us the World Cup' — what the manager said",
+      "The tunnel-clash quote everyone is screenshotting",
+      "'We were robbed' — coach blasts the referee"
+    ]
+  },
+  {
+    "id": "goal_geometry",
+    "label": "Why that goal was nearly impossible",
+    "template": "Explainer",
+    "weight": 2,
+    "timing": "post",
+    "hint": "Convert the un-showable wonder-goal crave into legal curiosity: recreate the move top-down with numbered passes and dashed run-paths, pay off with an xG / shot-speed stat. Never the broadcast clip, only the geometry.",
+    "examples": [
+      "This goal should have been a 2% chance",
+      "The 6-pass move no defender could stop",
+      "40 yards out — the shot-speed that broke the net"
+    ]
+  },
+  {
+    "id": "round32_format",
+    "label": "How the Round of 32 forms",
+    "template": "Explainer",
+    "weight": 2,
+    "timing": "evergreen",
+    "hint": "Explain how the knockout bracket forms AFTER the groups: top 2 of each of the 12 groups + the 8 best third-place teams = 32 teams in the brand-new Round of 32. Make it click for a US newcomer; withhold the 'best thirds' twist to the end.",
+    "examples": [
+      "What happens after the group stage?",
+      "Top 2 + 8 best thirds, explained",
+      "How 32 teams reach the Round of 32"
+    ]
+  },
+  {
+    "id": "best_thirds",
+    "label": "Best third-place race",
+    "template": "Explainer",
+    "weight": 2,
+    "timing": "during",
+    "hint": "Explain/track the race for the 8 best third-place spots — the new 2026 drama where finishing 3rd can STILL advance. Who's sneaking in, who's sweating. Use real current standings (from the digest) when available.",
+    "examples": [
+      "3rd place but still alive?",
+      "The 8 best third-place race",
+      "Who sneaks into the Round of 32"
+    ]
+  },
+  {
+    "id": "group_verdict",
+    "label": "Group: who's through, who's out",
+    "template": "Scoreboard",
+    "weight": 3,
+    "timing": "post",
+    "hint": "After a group finishes (use the REAL final standings from the digest), show the final table — who ADVANCED, who's ELIMINATED, and who they face next. Fill rows with each team + points; lead with the biggest story (a giant crashing out, or a debutant through).",
+    "examples": [
+      "Group D is done — who advanced?",
+      "Eliminated: the giant that crashed out",
+      "Final Group C table: through and out"
+    ]
+  },
+  {
+    "id": "group_hype",
+    "label": "Group hype (single epic clip)",
+    "template": "Prediction",
+    "weight": 1,
+    "timing": "pre",
+    "hint": "Hype ONE World Cup 2026 group's must-watch storyline in ~25s — punchy, dramatic, build anticipation. This is the daily MOVING (Kling) hero, so write it as a single epic build (NOT a list); image_prompt = one cinematic stadium/action scene. End on a subscribe nudge.",
+    "examples": [
+      "Group D: can the USA survive?",
+      "The Group of Death, previewed",
+      "Argentina's title defense starts here"
+    ]
+  },
+  {
+    "id": "power_ranking",
+    "label": "Tournament power ranking (cumulative 1-48)",
+    "template": "TierList",
+    "weight": 2,
+    "timing": "post",
+    "hint": "Rank teams by CUMULATIVE tournament performance so far (the real current standings are injected into the topic — use them, fill rows). Tier S to F by points + goal difference + stage reached. Lead with the headline (a giant slipping, a surprise on top). End on 'Agree with my ranking? 👇'.",
+    "examples": [
+      "The teams left, power-ranked",
+      "Power ranking after the group stage",
+      "Best eliminated vs worst survivor"
+    ]
+  },
+  {
+    "id": "match_preview_prediction",
+    "label": "Match Preview and Prediction",
+    "template": "Prediction",
+    "weight": 3,
+    "timing": "during",
+    "hint": "Compare two teams playing today side-by-side. Analyze their strengths and weaknesses one by one, state who the favorite is, and make a final prediction. End on a subscribe nudge and 'You decide 👇'.",
+    "examples": [
+      "Spain vs Uruguay prediction",
+      "USA vs Paraguay: strengths, weaknesses and favorite",
+      "Germany vs Ecuador: who wins today?"
+    ]
+  },
+  {
+    "id": "match_moment_hero",
+    "label": "Decisive Goal or Miss Highlight",
+    "template": "MatchMoment",
+    "weight": 5,
+    "timing": "post",
+    "hint": "Focus specifically on the key goal scored in the match (or the clearest missed opportunity if there were no goals). Narrate the build-up, the strike, and the crowd reaction in a highly dramatic and engaging way. Keep the on-screen text clean and use dynamic action terms.",
+    "examples": [
+      "The stunning 25-yard volley that won the match",
+      "How did they miss this open goal in the 90th minute?",
+      "The incredible solo run and finish that sealed the game"
+    ]
+  }
+]

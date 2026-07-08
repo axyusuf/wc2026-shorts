@@ -1,0 +1,106 @@
+{
+  "channelTopic": "FIFA World Cup 2026",
+  "language": "en",
+  "locale": "en-US",
+  "shortsPerNight": 3,
+  "tts": {
+    "engine": "msedge",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+3%",
+    "pitch": "+0Hz",
+    "format": "AUDIO_48KHZ_192KBITRATE_MONO_MP3"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "concurrency": 1,
+    "minSeconds": 30,
+    "maxSeconds": 50,
+    "enabled": true,
+    "model": "fal-ai/kling-video/v2.1/standard/image-to-video",
+    "durationSec": 5,
+    "perDay": 1,
+    "heroAngle": "group_hype",
+    "realPhoto": true,
+    "cicadaMode": true
+  },
+  "claude": {
+    "cmd": "claude",
+    "model": "claude-sonnet-4-6",
+    "factCheck": true,
+    "permissionMode": "bypassPermissions"
+  },
+  "images": {
+    "enabled": true,
+    "model": "fal-ai/flux/schnell",
+    "heroModel": "fal-ai/flux/dev",
+    "editModel": "fal-ai/nano-banana-2/edit",
+    "logoStrip": false,
+    "perShort": 1
+  },
+  "matchDigest": {
+    "enabled": true
+  },
+  "prediction": {
+    "enabled": false,
+    "perDay": 1,
+    "images": true
+  },
+  "fanBroadcast": {
+    "channel": "WC26",
+    "durationSec": 5,
+    "shortSeconds": 8,
+    "fanShortsPerDay": 0,
+    "favoriteTeams": [
+      "Brazil",
+      "Argentina",
+      "France",
+      "England",
+      "Spain",
+      "Germany",
+      "Portugal",
+      "Netherlands",
+      "Italy",
+      "Mexico",
+      "USA",
+      "Colombia",
+      "Uruguay",
+      "Morocco",
+      "Croatia",
+      "Belgium"
+    ],
+    "heroShortsPerDay": 0,
+    "goalShortsPerDay": 0,
+    "useKenBurns": true,
+    "fanImages": 3,
+    "chrome": "off",
+    "scenes": [
+      "stands"
+    ]
+  },
+  "upload": {
+    "enabled": true,
+    "privacyStatus": "public",
+    "categoryId": "17",
+    "madeForKids": false
+  },
+  "baseTags": [
+    "worldcup2026",
+    "fifaworldcup",
+    "soccer",
+    "football",
+    "worldcup",
+    "shorts"
+  ],
+  "loopBait": {
+    "enabled": true,
+    "perDay": 3,
+    "seconds": 6
+  },
+  "topScorers": {
+    "enabled": true,
+    "maxPerDay": 3,
+    "assists": true
+  }
+}
